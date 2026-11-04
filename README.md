@@ -33,4 +33,5 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 - On-Orbit Servicing
 - Safe and Reliable Space Autonomy
 - LLMs and VLMs for Satellite Operations
-- Physics-Informed AI
+- Physics-Informed AI and Hybrid Models
+- Optimal Control
