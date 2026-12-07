@@ -32,7 +32,7 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 - Proximity Operations & Rendezvous
 - On-Orbit Servicing
 - Safe and Reliable Space Autonomy
-- LLMs and VLMs for Satellite Operations
 - Physics-Informed AI methods
 - Optimal Control
-- Quantum Algorithms and Optimization
+- Learning-based Control
+- Quantum Machine Learning, Algorithms and Optimisation
