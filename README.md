@@ -14,7 +14,11 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 - **[mpc-rendezvous](https://github.com/ag-din/mpc-rendezvous)** <sub>[2026] · [python, cvxpy, scipy, clarabel]</sub><br>
   Comparative study of four MPC controllers (fixed-horizon QP and LP, variable-horizon VHLP and VHQP) for spacecraft rendezvous on a circular orbit. Fuel (total Δv), number of firings, settling time, final position error, visibility-cone violation (sampled and inter-sample) and computation time are measured in a nominal scenario (linear HCW plant) and in a more realistic Monte Carlo scenario (two-body dynamics, navigation noise, minimum impulse bit and execution errors).
 
-### 🧠 Other Projects
+### AI/ML Projects in Industry
+
+- Building...
+
+### 🧠 Research Projects (Theses)
 
 - **[ppo-pirl-methods](https://github.com/ag-din/ppo-pirl-methods)** <sub>[2026, MSc AI thesis] · [python, gymnasium, stable-baselines3, optuna, rliable]</sub><br>
   Controlled comparison of physics-prior integration strategies (reward shaping, state augmentation, and policy augmentation)
