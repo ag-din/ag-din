@@ -14,7 +14,7 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 - **[mpc-rendezvous](https://github.com/ag-din/mpc-rendezvous)** <sub>[2026] · [python, cvxpy, scipy, clarabel]</sub><br>
   Comparative study of four MPC controllers (fixed-horizon QP and LP, variable-horizon VHLP and VHQP) for spacecraft rendezvous on a circular orbit. Fuel (total Δv), number of firings, settling time, final position error, visibility-cone violation (sampled and inter-sample) and computation time are measured in a nominal scenario (linear HCW plant) and in a more realistic Monte Carlo scenario (two-body dynamics, navigation noise, minimum impulse bit and execution errors).
 
-### AI/ML Projects in Industry
+### 🤖 AI/ML Projects in Industry
 
 - Building...
 
