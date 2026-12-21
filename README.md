@@ -18,7 +18,7 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 
 - Building...
 
-### 🧠 Research Projects (Theses)
+### 🧠 Research Projects
 
 - **[ppo-pirl-methods](https://github.com/ag-din/ppo-pirl-methods)** <sub>[2026, MSc AI thesis] · [python, gymnasium, stable-baselines3, optuna, rliable]</sub><br>
   Controlled comparison of physics-prior integration strategies (reward shaping, state augmentation, and policy augmentation)
