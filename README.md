@@ -18,7 +18,7 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 
 - Building...
 
-- **[data-qa-automation](https://github.com/ag-din/data-qa-automation)** <sub>[2024-2025, Industry Case Study] · [python, langchain, gcp, colab, streamlit, docker]</sub><br>
+- **data-qa-automation** <sub>[2024-2025, Industry Case Study] · [python, langchain, gcp, colab, streamlit, docker]</sub><br>
   As an ML/AI Engineer, I lead, designed and built LLM and RAG-based tools that helped a non-technical data team review data faster, focus on what matters, and make    better data quality decisions. *High-level description only; no code or data included.*
   
 
