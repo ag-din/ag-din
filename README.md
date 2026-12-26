@@ -15,9 +15,8 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
   Comparative study of four MPC controllers (fixed-horizon QP and LP, variable-horizon VHLP and VHQP) for spacecraft rendezvous on a circular orbit. Fuel (total Δv), number of firings, settling time, final position error, visibility-cone violation (sampled and inter-sample) and computation time are measured in a nominal scenario (linear HCW plant) and in a more realistic Monte Carlo scenario (two-body dynamics, navigation noise, minimum impulse bit and execution errors).
 
 ### 🤖 AI/ML Projects
-- **complex-data-ingestion-pipeline** <sub>[2024-2025, Industry Case Study] · [python, gcp, aws, docker]</sub><br>
 
-- **complex-data-ingestion-pipeline**
+- **complex-data-ingestion-pipeline** <sub>[2024-2025, Industry Case Study] · [python, gcp, aws, docker]</sub><br>
 As ML/AI Engineer, I developed an automatic cloud-agnostic pipeline. Each month, a scheduler starts an instance machine in the cloud that reads a growing 1.5 TB source of date-based folders, selects, standardizes and joins the useful data, expands codes with external data, loads it into a table and powers off. *No code or data included.*
   
 - **client-insights-reports** <sub>[2021-2023, Industry Case Study] · [python, gcp, streamlit, fastapi, docker]</sub><br>
