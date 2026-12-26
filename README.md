@@ -6,7 +6,7 @@ I'm a physicist (5 years degree, eq. combined BSc+MSc) with an MSc in AI and 5+ 
 
 ---
 
-### 🛰️ Featured Projects
+### 🛰️ Space Projects
 
 - **[geo-refuel-mission-planner](https://github.com/ag-din/geo-refuel-mission-planner)** <sub>[2026] · [python, scipy, numpy]</sub><br>
 Simulation of a mission-planning strategy for a single servicer spacecraft refuelling multiple client satellites in GEO, servicing targets sequentially under time and fuel constraints. A Total Sweep Angle (TSA) heuristic validated against brute-force search.
