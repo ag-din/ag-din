@@ -60,3 +60,6 @@ As an ML/AI Engineer, I lead, designed and built LLM and RAG-based tools that he
 - Optimal Control
 - Learning-based Control
 - Quantum Machine Learning, Algorithms and Optimisation
+- Classical Machine Learning, Reinforcement Learning and Neural Networks
+- Building LLM-based Applications
+- Building Complex Data Pipelines
