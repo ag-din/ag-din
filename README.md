@@ -16,7 +16,8 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 
 ### 🤖 AI/ML Projects
 
-- Building...
+- **ner-training-pipeline** <sub>[2021-2022, Industry Case Study] · [python, gcp]</sub><br>
+As an ML/AI Engineer, I developed a Vertex AI pipeline to tune, train and evaluate a custom NER model, and to quantify improvements over previous versions. *High-level description only; no code or data included.*
 
 - **llm-assisted-taxonomy-generation** <sub>[2023-2024, Industry Case Study] · [python, langchain, gcp]</sub><br>
 As ML/AI Engineer, I designed and built a three-level taxonomy of 20,000+ terms using an LLM-assisted approach that supported human reviewers. Includes LLM-as-a-judge voting and human-in-the-loop QA. *High-level description only; no code or data included.*
