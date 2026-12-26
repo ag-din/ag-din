@@ -16,6 +16,9 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 
 ### 🤖 AI/ML Projects
 
+- **client-insights-reports** <sub>[2021-2023, Industry Case Study] · [python, gcp, streamlit, fastapi, docker]</sub><br>
+As an ML/AI Engineer, I developed interactive reports that combined client and internal data, so prospective clients could explore the insights and see how the solution could help them. Built with FastAPI and Streamlit, packaged with Docker and deployed on Cloud Run. *No code or data included.*
+  
 - **distributed-data-mining** <sub>[2021-2025, Industry Case Study] · [python, gcp, aws]</sub><br>
 As an ML/AI Engineer, I helped develop a cloud-agnostic process to mine large datasets with parallel VMs that split the work, handle unstable connections between other cloud components, verify results and clean up temporary resources to avoid extra costs. Useful in startup environments where cloud migrations are frequent. *No code or data included.*
   
