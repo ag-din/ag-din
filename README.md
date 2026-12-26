@@ -63,3 +63,4 @@ As an ML/AI Engineer, I lead, designed and built LLM and RAG-based tools that he
 - Classical Machine Learning, Reinforcement Learning and Neural Networks
 - Building LLM-based Applications
 - Building Complex Data Pipelines
+- Research and Development
