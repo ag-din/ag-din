@@ -16,6 +16,9 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 
 ### 🤖 AI/ML Projects
 
+- **llm-based-applications** <sub>[2024-2025, Industry Case Study] · [python, langchain, gcp, fastapi, docker]</sub><br>
+As ML/AI Engineer, I developed LLM-based applications for document extraction, level assessment and content recommendation, using LangChain, RAG, internal APIs and structured JSON outputs. Built with FastAPI and Docker, and deployed on Cloud Run. *No code or data included.*
+
 - **complex-data-ingestion-pipeline** <sub>[2024-2025, Industry Case Study] · [python, gcp, aws, docker]</sub><br>
 As ML/AI Engineer, I developed an automatic cloud-agnostic pipeline. Each month, a scheduler starts an instance machine in the cloud that reads a growing 1.5 TB source of date-based folders, selects, standardizes and joins the useful data, expands codes with external data, loads it into a table and powers off. *No code or data included.*
   
