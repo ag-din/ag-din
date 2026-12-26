@@ -15,9 +15,13 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
   Comparative study of four MPC controllers (fixed-horizon QP and LP, variable-horizon VHLP and VHQP) for spacecraft rendezvous on a circular orbit. Fuel (total Δv), number of firings, settling time, final position error, visibility-cone violation (sampled and inter-sample) and computation time are measured in a nominal scenario (linear HCW plant) and in a more realistic Monte Carlo scenario (two-body dynamics, navigation noise, minimum impulse bit and execution errors).
 
 ### 🤖 AI/ML Projects
+- **complex-data-ingestion-pipeline** <sub>[2024-2025, Industry Case Study] · [python, gcp, aws, docker]</sub><br>
 
+- **complex-data-ingestion-pipeline**
+As ML/AI Engineer, I developed an automatic cloud-agnostic pipeline. Each month, a scheduler starts an instance machine in the cloud that reads a growing 1.5 TB source of date-based folders, selects, standardizes and joins the useful data, expands codes with external data, loads it into a table and powers off. *No code or data included.*
+  
 - **client-insights-reports** <sub>[2021-2023, Industry Case Study] · [python, gcp, streamlit, fastapi, docker]</sub><br>
-As an ML/AI Engineer, I developed interactive reports that combined client and internal data, so prospective clients could explore the insights and see how the solution could help them. Built with FastAPI and Streamlit, packaged with Docker and deployed on Cloud Run. *No code or data included.*
+As ML/AI Engineer, I developed interactive reports that combined client and internal data, so prospective clients could explore the insights and see how the solution could help them. Built with FastAPI and Streamlit, packaged with Docker and deployed on Cloud Run. *No code or data included.*
   
 - **distributed-data-mining** <sub>[2021-2025, Industry Case Study] · [python, gcp, aws]</sub><br>
 As an ML/AI Engineer, I helped develop a cloud-agnostic process to mine large datasets with parallel VMs that split the work, handle unstable connections between other cloud components, verify results and clean up temporary resources to avoid extra costs. Useful in startup environments where cloud migrations are frequent. *No code or data included.*
