@@ -18,6 +18,10 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 
 - Building...
 
+- **[data-qa-automation](https://github.com/ag-din/data-qa-automation)** <sub>[2024-2025, Real Problem in Industry] · [python, gcp (gcs, compute engine, artifact registry), colab, streamlit, docker]</sub><br>
+  Real industry case study. As an ML/AI Engineer, I built LLM and RAG-based tools that helped a non-technical data team review data faster, focus on what matters, and make    better data quality decisions. No code or data included.
+  
+
 ### 🧠 Research Projects
 
 - **[ppo-pirl-methods](https://github.com/ag-din/ppo-pirl-methods)** <sub>[2026, MSc AI thesis] · [python, gymnasium, stable-baselines3, optuna, rliable]</sub><br>
