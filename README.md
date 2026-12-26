@@ -16,6 +16,9 @@ Simulation of a mission-planning strategy for a single servicer spacecraft refue
 
 ### 🤖 AI/ML Projects
 
+- **distributed-data-mining** <sub>[2021-2025, Industry Case Study] · [python, gcp, aws]</sub><br>
+As an ML/AI Engineer, I helped develop a cloud-agnostic process to mine large datasets with parallel VMs that split the work, handle unstable connections between other cloud components, verify results and clean up temporary resources to avoid extra costs. Useful in startup environments where cloud migrations are frequent. *No code or data included.*
+  
 - **ner-training-pipeline** <sub>[2021-2022, Industry Case Study] · [python, gcp]</sub><br>
 As an ML/AI Engineer, I developed a Vertex AI pipeline to tune, train and evaluate a custom NER model, and to quantify improvements over previous versions. *No code or data included.*
 
